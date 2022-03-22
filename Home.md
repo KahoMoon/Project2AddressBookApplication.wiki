@@ -1,10 +1,3 @@
-## Team:
-### This Project 2 was created by:   
-Kaho Moon   
-Steven Salabao   
-Navreet Saini   
-Devin Baldwin   
-
 ## Description:   
 State of System:   
 Currently only two sections of the AddressBookApplication are inoperable/missing:   

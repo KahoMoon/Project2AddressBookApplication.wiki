@@ -1,5 +1,4 @@
-## Team:
-### This Project 2 was created by:   
+This Project 2 was created by:   
 Kaho Moon   <br>
 Steven Salabao   <br>
 Navreet Saini   <br>

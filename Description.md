@@ -4,34 +4,47 @@ Currently only two sections of the AddressBookApplication are inoperable/missing
 - TestSize.java has syntax errors   
 ![image](https://user-images.githubusercontent.com/35042304/159402357-2258771c-636a-4746-ac44-71c29df0c3e8.png)
 
-List of Classes:   
-# AddressBookApplication    
+## List of Classes:   
+
+AddressBookApplication    
 - This class is used to add data to and delete data from and query an address book   
-# Address    
+
+Address    
 - This class is used to contain and provide data necessary to represent an Address   
-# AddressTest    
+
+AddressTest    
 - This class is used to test the Address class   
-# AddressBook    
+
+AddressBook    
 - The purpose of this class is to represent a generic address book   
-# AddressBookTest    
+
+AddressBookTest    
 - This class is used to test the AddressBook class   
-# AddressEntry    
+
+AddressEntry    
 - This class is used to contain and provide data necessary to represent an AddressEntry   
-# AddressEntryTest    
+
+AddressEntryTest    
 - This class is used to test the AddressEntry class   
-# Name    
+
+Name    
 - This class is used to contain and provide data necessary to represent a Name   
-# NameTest    
+
+NameTest    
 - This class is used to test the Name class
-# DataBaseConnect    
+
+DataBaseConnect    
 - The purpose of this class is to print out all entries in the database   
-# Display    
+
+Display    
 - Creates a window containing a button to list addresses   
-# Menu    
+
+Menu    
 - This class is used to provide prompt to the user to create enter in data to an AddressEntry   
-# MenuTest    
+
+MenuTest    
 - This class is used to test the Menu class   
 
-Scrum Board:   
+## Scrum Board:   
 ![image](https://user-images.githubusercontent.com/35042304/159402695-e8c9f013-67a2-42ee-9cbb-6e340ab29905.png)
 **Please note that everyone did work, but ZenHub failed to update our assignment icons**
